@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Marcellus", serif;;
+    background-color: #EBD9FF;
+    color: #1a1033;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: #e99505;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+.nav-logo img{
+    display: block;
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: double;
+    text-transform: none;
+    color: #E9A11B;
+}
+.nav-links a:hover{
+    color: #6c2bff;
+    border-bottom: 2px solid #6c2bff;
+}
+.hero{
+    position: relative;
+    padding: 40px 60px 80px;
+    min-height: 650px;
+}
+.hero-topo{
+    max-width: 420px;
+    margin-top: 60px;
+}
+.hero-text{
+    max-width: 420px;
+}
+.hero img{
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    width: 55%;
+    border-radius: 20px;
+}
+.hero-title{
+    font-family: "Great Vibes", cursive;
+    font-size: 40px;
+    font-weight: 700;
+    color: #4A2574;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.hero-title .viagen{
+    color: #4A2574;
+    font-weight: 700;
+}
+.hero-title .conexoes{
+    color: #4A2574;
+    font-weight: 700;
+}
+.hero-text p{
+    font-size: 15px;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+.hero-text button{
+    background-color: #e99505;
+    color: black;
+    border: none;
+    padding: 16px 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.hero-text button:hover{
+    background-color: rgba(174, 75, 224, 0.687);
+}
+footer{
+    background-color: lavender;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-logo img{
+    display: block;
+    height: 100px;
+    width: 100px;
+}
+.footer-copy{
+    font-size: 12px;
+    color: black;
+    letter-spacing: 0.9px;
+}
+.footer-socials img{
+    width: 40px;
+    height: 40px;
+    opacity: 0.8;
+}

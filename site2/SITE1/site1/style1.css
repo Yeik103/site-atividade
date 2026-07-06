@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Marcellus", serif;;
+    background-color: #EBD9FF;
+    color: #1a1033;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: #e99505;
+}
+ul{
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+.nav-logo img{
+    display: block;
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+
+}
+.nav-links li a:hover{
+    border-bottom: 2px solid #6c2bff;
+    text-transform: uppercase;
+    color: #6c2bff;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 40px 60px 80px;
+    flex-wrap: wrap;
+}
+.hero img{
+    position: relative;
+    width: 60%;
+    border-radius: 25px;
+}
+.hero-topo{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.hero-text{
+    max-width: 480px;
+}
+.hero-title{
+    font-family: "Great Vibes", cursive;
+    font-size: 48px;
+    font-weight: 700;
+    color: #4A2574;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+.hero-tittle .historias{
+    color: #4A2574;
+}
+.hero-tittle .viagens{
+    font-family: "Great Vibes", cursive;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 50px;
+}
+.hero-text p{
+    font-size: 15px;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.hero-text button{
+    background-color: #e99505;
+    color: black;
+    border: none;
+    padding: 16px 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.hero-text button:hover{
+    background-color: #b98938;
+}
+.hero-servicos{
+    text-align: center;
+    padding: 40px 60px 80px;
+}
+.hero-servicos h1{
+    font-family: serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #4A2574;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    flex-wrap: wrap;
+}
+.hero-banner-content{
+    max-width: 260px;
+    text-align: center;
+}
+.hero-banne-content img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 16px;
+}
+.her-banner-content h3.viagens{
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+.hero-banner-content p{
+    font-size: 13px;
+    color: #777777;
+    line-height: 1.5;
+    max-width: 0 auto;
+}
+footer{
+    background-color: lavender;
+    padding: 10px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.footer-logo img{
+    display: block;
+    height: 100px;
+    width: 100px;
+}
+.footer-copy{
+    font-size: 12px;
+    color: black;
+}
+.footer-socials img{
+    width: 40px;
+    height: 40px;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+.footer-socials img:hover{
+    opacity: 1;
+}
